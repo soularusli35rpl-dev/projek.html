@@ -1,0 +1,45 @@
+h2{
+    color:teal;
+    text-align:center;
+}
+p{
+    color:darkmagenta;
+    background-color:blanchedalmond;
+}
+.highlight{
+    text-align: center;
+    color:palevioletred;
+}
+
+#judul-hal{
+    font-family: Cambria, Cochin, Georgia,Times, 'Times New Roman';
+     color:magenta;
+}
+
+h1, h2, h3 {
+font-family: "Segoe UI", Arial, sans-serif;
+color:maroon;
+}
+nav a {
+text-decoration: none;
+color:darkolivegreen;
+font-weight: bold;
+}
+nav a:hover {
+color:goldenrod;
+background-color:burlywood;
+}
+body {
+font-family: Arial, 12-serif;
+line-height: 1.6;
+}
+
+button {
+background-color: rgb(255, 254, 254);
+color: rgb(0, 0, 0);
+padding: 8px 16px;
+}
+
+button:hover {
+background-color: rgba(9, 9, 9, 0.7);
+}
