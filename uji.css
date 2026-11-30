@@ -1,0 +1,24 @@
+h4{
+    color:maroon;
+    background-color:blanchedalmond;
+}
+p{
+    color:darkolivegreen;
+    background-color:darkkhaki;
+}
+.highlight{
+    text-align: center;
+    color:palevioletred;
+}
+
+#judul-hal{
+    font-family: Cambria, Cochin, Georgia,Times, 'Times New Roman';
+     color:magenta;
+}
+h2{
+    color:palevioletred;
+    text-align:center;
+}
+.mark{
+     color: maroon; 
+}
